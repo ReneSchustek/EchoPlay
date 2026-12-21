@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen an EchoPlay stehen hier.
 Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.6.2] — 2026-12-21
+
+### Sicherheit
+
+- `System.Text.Json` 11.0.1 schließt zwei als hoch eingestufte Lücken (GHSA-jhxf-6qff-p2jg,
+  GHSA-mr7c-36pq-2g89).
+
 ## [1.6.1] — 2026-11-23
 
 ### Geändert

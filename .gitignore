@@ -86,3 +86,6 @@ BundleArtifacts/
 BenchmarkDotNet.Artifacts/
 # Setup-Publish-Artefakte (self-contained Publish + kompilierte Setup.exe, ~300 MB)
 dist/
+
+# Projektdoku und Bilder der README gehören ins Repository
+!/docs/
